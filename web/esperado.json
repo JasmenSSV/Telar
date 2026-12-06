@@ -1,0 +1,535 @@
+{
+ "filtros": [
+  {
+   "filtro": {},
+   "ids": [
+    "P-01",
+    "P-02",
+    "P-03",
+    "P-04",
+    "P-05",
+    "P-06",
+    "P-07",
+    "P-08",
+    "P-09",
+    "P-10",
+    "P-11",
+    "P-12",
+    "P-13",
+    "P-14",
+    "P-15",
+    "P-16",
+    "P-17",
+    "P-18",
+    "P-19",
+    "P-20",
+    "P-21",
+    "P-22",
+    "P-23",
+    "P-24"
+   ]
+  },
+  {
+   "filtro": {
+    "categoria": "Jeans"
+   },
+   "ids": [
+    "P-01",
+    "P-02",
+    "P-03",
+    "P-04",
+    "P-05",
+    "P-06"
+   ]
+  },
+  {
+   "filtro": {
+    "categoria": "Polos",
+    "orden": "precio-asc"
+   },
+   "ids": [
+    "P-07",
+    "P-08",
+    "P-09",
+    "P-10",
+    "P-11"
+   ]
+  },
+  {
+   "filtro": {
+    "talla": "28"
+   },
+   "ids": [
+    "P-01",
+    "P-02",
+    "P-04",
+    "P-05",
+    "P-06"
+   ]
+  },
+  {
+   "filtro": {
+    "talla": "M",
+    "color": "negro"
+   },
+   "ids": [
+    "P-07",
+    "P-08",
+    "P-10",
+    "P-14",
+    "P-18"
+   ]
+  },
+  {
+   "filtro": {
+    "color": "índigo",
+    "orden": "precio-desc"
+   },
+   "ids": [
+    "P-17",
+    "P-04",
+    "P-02",
+    "P-16",
+    "P-01"
+   ]
+  },
+  {
+   "filtro": {
+    "min": 5000,
+    "max": 10000
+   },
+   "ids": [
+    "P-05",
+    "P-08",
+    "P-09",
+    "P-10",
+    "P-11",
+    "P-21",
+    "P-23"
+   ]
+  },
+  {
+   "filtro": {
+    "oferta": true
+   },
+   "ids": [
+    "P-05",
+    "P-07",
+    "P-13"
+   ]
+  },
+  {
+   "filtro": {
+    "categoria": "Vestidos",
+    "talla": "XL",
+    "orden": "novedades"
+   },
+   "ids": [
+    "P-16",
+    "P-15",
+    "P-14",
+    "P-13"
+   ]
+  },
+  {
+   "filtro": {
+    "categoria": "Casacas",
+    "talla": "S"
+   },
+   "ids": [
+    "P-17",
+    "P-18",
+    "P-20"
+   ]
+  },
+  {
+   "filtro": {
+    "talla": "Única",
+    "min": 4000
+   },
+   "ids": [
+    "P-21",
+    "P-23",
+    "P-24"
+   ]
+  },
+  {
+   "filtro": {
+    "color": "rosa"
+   },
+   "ids": []
+  }
+ ],
+ "carritos": [
+  {
+   "lineas": [],
+   "departamento": "Lima",
+   "resumen": {
+    "subtotal": 0,
+    "envio": 0,
+    "total": 0,
+    "faltan": 0
+   }
+  },
+  {
+   "lineas": [
+    {
+     "id": "P-01",
+     "talla": "28",
+     "color": "índigo",
+     "cant": 1
+    },
+    {
+     "id": "P-07",
+     "talla": "M",
+     "color": "blanco",
+     "cant": 2
+    }
+   ],
+   "departamento": "Lima",
+   "resumen": {
+    "subtotal": 22970,
+    "envio": 1000,
+    "total": 23970,
+    "faltan": 2030
+   }
+  },
+  {
+   "lineas": [
+    {
+     "id": "P-01",
+     "talla": "28",
+     "color": "índigo",
+     "cant": 1
+    },
+    {
+     "id": "P-07",
+     "talla": "M",
+     "color": "blanco",
+     "cant": 2
+    }
+   ],
+   "departamento": "Cusco",
+   "resumen": {
+    "subtotal": 22970,
+    "envio": 1800,
+    "total": 24770,
+    "faltan": 2030
+   }
+  },
+  {
+   "lineas": [
+    {
+     "id": "P-01",
+     "talla": "30",
+     "color": "negro",
+     "cant": 2
+    }
+   ],
+   "departamento": "Arequipa",
+   "resumen": {
+    "subtotal": 25980,
+    "envio": 0,
+    "total": 25980,
+    "faltan": 0
+   }
+  },
+  {
+   "lineas": [
+    {
+     "id": "P-17",
+     "talla": "M",
+     "color": "índigo",
+     "cant": 1
+    },
+    {
+     "id": "P-05",
+     "talla": "28",
+     "color": "celeste",
+     "cant": 1
+    }
+   ],
+   "departamento": "Callao",
+   "resumen": {
+    "subtotal": 29980,
+    "envio": 0,
+    "total": 29980,
+    "faltan": 0
+   }
+  },
+  {
+   "lineas": [
+    {
+     "id": "P-22",
+     "talla": "Única",
+     "color": "negro",
+     "cant": 1
+    }
+   ],
+   "departamento": "Piura",
+   "resumen": {
+    "subtotal": 3990,
+    "envio": 1800,
+    "total": 5790,
+    "faltan": 21010
+   }
+  }
+ ],
+ "validaciones": [
+  {
+   "campo": "nombre",
+   "valor": "Lucía",
+   "mensaje": "Escribe tu nombre y apellido, por ejemplo Lucía Paredes."
+  },
+  {
+   "campo": "nombre",
+   "valor": "Lucía Paredes",
+   "mensaje": ""
+  },
+  {
+   "campo": "correo",
+   "valor": "lucia@correo",
+   "mensaje": "Revisa el correo: falta algo, por ejemplo nombre@correo.com."
+  },
+  {
+   "campo": "correo",
+   "valor": "lucia@correo.com",
+   "mensaje": ""
+  },
+  {
+   "campo": "telefono",
+   "valor": "912 345 678",
+   "mensaje": ""
+  },
+  {
+   "campo": "telefono",
+   "valor": "812345678",
+   "mensaje": "El celular tiene 9 dígitos y empieza con 9."
+  },
+  {
+   "campo": "telefono",
+   "valor": "91234",
+   "mensaje": "El celular tiene 9 dígitos y empieza con 9."
+  },
+  {
+   "campo": "dni",
+   "valor": "7654321",
+   "mensaje": "El DNI tiene 8 dígitos, sin espacios."
+  },
+  {
+   "campo": "dni",
+   "valor": "76543210",
+   "mensaje": ""
+  },
+  {
+   "campo": "direccion",
+   "valor": "Av. Sol 12",
+   "mensaje": ""
+  },
+  {
+   "campo": "direccion",
+   "valor": "Calle Los Pinos 245, dpto. 301",
+   "mensaje": ""
+  },
+  {
+   "campo": "departamento",
+   "valor": "Lima",
+   "mensaje": ""
+  },
+  {
+   "campo": "departamento",
+   "valor": "Loreto",
+   "mensaje": "Todavía no llegamos a Loreto. Elige otro destino o recoge en tienda."
+  },
+  {
+   "campo": "departamento",
+   "valor": "Narnia",
+   "mensaje": "Elige un departamento de la lista."
+  },
+  {
+   "campo": "distrito",
+   "valor": "Su",
+   "mensaje": "Escribe el distrito."
+  },
+  {
+   "campo": "distrito",
+   "valor": "Miraflores",
+   "mensaje": ""
+  },
+  {
+   "campo": "tarjeta",
+   "valor": "4111 1111 1111 1111",
+   "mensaje": ""
+  },
+  {
+   "campo": "tarjeta",
+   "valor": "4111 1111 1111 1112",
+   "mensaje": "El número de tarjeta no es válido. Revisa los dígitos."
+  },
+  {
+   "campo": "tarjeta",
+   "valor": "4000 0000 0000 0002",
+   "mensaje": ""
+  },
+  {
+   "campo": "vence",
+   "valor": "08/29",
+   "mensaje": ""
+  },
+  {
+   "campo": "vence",
+   "valor": "11/26",
+   "mensaje": "La tarjeta está vencida."
+  },
+  {
+   "campo": "vence",
+   "valor": "12/26",
+   "mensaje": ""
+  },
+  {
+   "campo": "vence",
+   "valor": "13/29",
+   "mensaje": "Escribe el vencimiento como MM/AA, por ejemplo 08/29."
+  },
+  {
+   "campo": "vence",
+   "valor": "0829",
+   "mensaje": "Escribe el vencimiento como MM/AA, por ejemplo 08/29."
+  },
+  {
+   "campo": "cvv",
+   "valor": "123",
+   "mensaje": ""
+  },
+  {
+   "campo": "cvv",
+   "valor": "12",
+   "mensaje": "El código de seguridad tiene 3 dígitos."
+  }
+ ],
+ "pagos": [
+  {
+   "numero": "4111 1111 1111 1111",
+   "r": {
+    "ok": true,
+    "motivo": ""
+   }
+  },
+  {
+   "numero": "4000 0000 0000 0002",
+   "r": {
+    "ok": false,
+    "motivo": "Fondos insuficientes. Prueba con otra tarjeta."
+   }
+  },
+  {
+   "numero": "4000000000000119",
+   "r": {
+    "ok": false,
+    "motivo": "El banco no autorizó la operación. Llama a tu banco o usa otra tarjeta."
+   }
+  },
+  {
+   "numero": "5555 5555 5555 4444",
+   "r": {
+    "ok": true,
+    "motivo": ""
+   }
+  }
+ ],
+ "formatos": [
+  {
+   "centimos": 0,
+   "texto": "S/ 0,00"
+  },
+  {
+   "centimos": 5,
+   "texto": "S/ 0,05"
+  },
+  {
+   "centimos": 990,
+   "texto": "S/ 9,90"
+  },
+  {
+   "centimos": 4990,
+   "texto": "S/ 49,90"
+  },
+  {
+   "centimos": 12990,
+   "texto": "S/ 129,90"
+  },
+  {
+   "centimos": 22970,
+   "texto": "S/ 229,70"
+  },
+  {
+   "centimos": 25000,
+   "texto": "S/ 250,00"
+  },
+  {
+   "centimos": 128654,
+   "texto": "S/ 1 286,54"
+  },
+  {
+   "centimos": 100000000,
+   "texto": "S/ 1 000 000,00"
+  }
+ ],
+ "agregar": [
+  {
+   "caso": "talla 32 agotada",
+   "r": {
+    "ok": false,
+    "motivo": "agotado",
+    "lineas": []
+   }
+  },
+  {
+   "caso": "2 unidades de la talla 28",
+   "r": {
+    "ok": true,
+    "motivo": "",
+    "lineas": [
+     {
+      "id": "P-01",
+      "talla": "28",
+      "color": "negro",
+      "cant": 2
+     }
+    ]
+   }
+  },
+  {
+   "caso": "tope en la talla 28",
+   "r": {
+    "ok": false,
+    "motivo": "tope",
+    "lineas": [
+     {
+      "id": "P-01",
+      "talla": "28",
+      "color": "negro",
+      "cant": 3
+     }
+    ]
+   }
+  }
+ ],
+ "totales": {
+  "productos": 24,
+  "por_categoria": {
+   "Jeans": 6,
+   "Polos": 5,
+   "Vestidos": 5,
+   "Casacas": 4,
+   "Accesorios": 4
+  },
+  "pedidos": {
+   "Pendiente de pago": 2,
+   "En preparación": 4,
+   "Enviado": 5,
+   "Entregado": 9,
+   "Cancelado": 2
+  }
+ }
+}

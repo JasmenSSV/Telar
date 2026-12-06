@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Telar</title>
+<meta name="description" content="Tienda en línea de ropa de ejemplo: catálogo con filtros, stock por talla, carrito, compra con validación, pago simulado, pedidos y administración.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="salto" href="#contenido">Saltar al contenido</a>
+<div id="sin-conexion" class="banda" role="alert" hidden>Sin conexión. Tu carrito queda guardado en este dispositivo; el pago se habilita cuando vuelvas a conectarte.</div>
+<header class="cab">
+<div class="wrap cab-in">
+<a class="marca" href="#portada" aria-label="Telar, inicio">TELAR</a>
+<nav class="menu" aria-label="Principal">
+<a href="#catalogo" data-ruta="catalogo">Catálogo</a>
+<a href="#cuenta" data-ruta="cuenta">Mi cuenta</a>
+<a href="#admin" data-ruta="admin">Administración</a>
+<a href="#metodo" data-ruta="metodo">Método</a>
+<a href="#carrito" data-ruta="carrito" class="carro">Carrito <span id="n-carro" class="n">0</span></a>
+</nav>
+</div>
+</header>
+<main id="contenido" tabindex="-1"><div class="wrap"><p class="lead">Cargando la tienda…</p></div></main>
+<div id="aviso" class="solo-lector" role="status" aria-live="polite"></div>
+<footer class="pie">
+<div class="wrap pie-in">
+<p>Telar es una tienda de ejemplo. Productos, fotos y pedidos son inventados; el pago es simulado y no mueve dinero.</p>
+<div class="pie-bt">
+<button type="button" class="chip" id="tema" aria-pressed="false">Tema oscuro</button>
+<button type="button" class="chip" id="sim-off" aria-pressed="false">Simular sin conexión</button>
+</div>
+</div>
+</footer>
+<script src="nucleo.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
